@@ -1,0 +1,7 @@
+# Juniper Device List
+# One IP address per line
+# Lines starting with # are ignored
+
+10.30.0.240
+10.30.0.241
+
